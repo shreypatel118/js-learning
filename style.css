@@ -1,0 +1,21 @@
+#buttonconatiner{
+    display:block;
+    font-size: 5em;
+    text-align: center;background-color: #8cbbf5;
+    inline-size: 100%;
+
+}
+#counter{
+    display:block;
+    font-size: 10em;
+    text-align: center;
+}
+.btn{
+    font-size: 2em;
+    margin: 10px;
+    background-color: #8cbbf5;
+    transition: background-color 0.2s;
+}
+.btn:hover{
+    background-color: #091fc4;
+}
